@@ -1,0 +1,10 @@
+pypdf
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+fastapi
+uvicorn
+streamlit
+python-multipart
+requests
